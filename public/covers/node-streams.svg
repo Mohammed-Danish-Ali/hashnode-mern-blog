@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0B1120"/>
+  <defs>
+    <linearGradient id="streamGrad" x1="160" y1="315" x2="1040" y2="315" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <!-- Horizontal pipeline lanes -->
+  <path d="M 120 215 H 1080" stroke="#1E293B" stroke-width="2"/>
+  <path d="M 120 315 H 1080" stroke="#1E293B" stroke-width="2"/>
+  <path d="M 120 415 H 1080" stroke="#1E293B" stroke-width="2"/>
+  <!-- Stream flow curves -->
+  <path d="M 160 215 C 320 215, 360 315, 500 315 C 640 315, 680 215, 840 215 H 1040" stroke="url(#streamGrad)" stroke-width="4" fill="none"/>
+  <path d="M 160 415 C 320 415, 360 315, 500 315 C 640 315, 680 415, 840 415 H 1040" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="3" fill="none"/>
+  <!-- Buffer Stages -->
+  <rect x="200" y="175" width="130" height="80" rx="10" fill="#172033" stroke="#334155" stroke-width="2"/>
+  <rect x="224" y="205" width="82" height="20" rx="4" fill="#2563EB"/>
+  <rect x="520" y="265" width="160" height="100" rx="12" fill="#1E293B" stroke="#3B82F6" stroke-width="2.5"/>
+  <rect x="548" y="298" width="22" height="34" rx="4" fill="#60A5FA"/>
+  <rect x="582" y="298" width="22" height="34" rx="4" fill="#3B82F6"/>
+  <rect x="616" y="298" width="22" height="34" rx="4" fill="#1D4ED8"/>
+  <rect x="870" y="375" width="130" height="80" rx="10" fill="#172033" stroke="#334155" stroke-width="2"/>
+  <rect x="894" y="405" width="82" height="20" rx="4" fill="#0EA5E9"/>
+  <!-- Flow markers -->
+  <circle cx="420" cy="272" r="8" fill="#60A5FA"/>
+  <circle cx="770" cy="260" r="8" fill="#38BDF8"/>
+  <circle cx="770" cy="370" r="6" fill="#93C5FD"/>
+</svg>

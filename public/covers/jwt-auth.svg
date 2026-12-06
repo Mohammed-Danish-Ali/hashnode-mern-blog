@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F1F5F9"/>
+  <!-- Concentric cryptographic / token architecture rings -->
+  <circle cx="600" cy="315" r="240" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <circle cx="600" cy="315" r="175" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <circle cx="600" cy="315" r="110" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <!-- Shield / Token Geometry -->
+  <path d="M 600 245 L 652 268 V 322 C 652 356 629 382 600 394 C 571 382 548 356 548 322 V 268 L 600 245 Z" fill="#0F172A" stroke="#2563EB" stroke-width="3"/>
+  <path d="M 580 318 L 594 332 L 622 302" stroke="#60A5FA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- JWT 3-part blocks -->
+  <rect x="170" y="285" width="160" height="60" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="195" y="309" width="110" height="12" rx="3" fill="#64748B"/>
+  <line x1="330" y1="315" x2="425" y2="315" stroke="#2563EB" stroke-width="2"/>
+  <rect x="870" y="285" width="160" height="60" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="895" y="309" width="110" height="12" rx="3" fill="#2563EB"/>
+  <line x1="775" y1="315" x2="870" y2="315" stroke="#2563EB" stroke-width="2"/>
+</svg>

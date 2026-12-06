@@ -1,0 +1,6 @@
+{
+  "name": "Hashnode",
+  "description": "Developer-first Markdown blogging and technical publishing platform with syntax-highlighted code snippets, tags, drafts, and author profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
